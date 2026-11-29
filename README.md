@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0463-island-perimeter](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0463-island-perimeter) |
 | [0605-can-place-flowers](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0704-binary-search) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1480-running-sum-of-1d-array) |
 ## Greedy
 |  |
@@ -250,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0278-first-bad-version) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->

@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 | [1051-height-checker](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1672-richest-customer-wealth) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0997-find-the-town-judge](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Two Pointers
 |  |
@@ -256,4 +258,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0303-range-sum-query-immutable) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->

@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0412-fizz-buzz) |
 | [0728-self-dividing-numbers](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0728-self-dividing-numbers) |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
 ## Recursion
 |  |
 | ------- |
@@ -261,4 +264,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [1357-apply-discount-every-n-orders](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnuragArya93/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
